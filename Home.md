@@ -1,1 +1,1 @@
-Welcome to the inferno-examples wiki!
+This is my wiki
